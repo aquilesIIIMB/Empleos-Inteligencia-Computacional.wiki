@@ -1,35 +1,38 @@
-h1. Industria
+# Industria
 
-h2. 1. Biometry Pass (Chilena)
-!http://www.biometrypass.com/wp-content/themes/handcrafted-wp-theme-master/images/logo.png!
-http://www.biometrypass.com/
+## 1. Biometry Pass (Chilena)
+![BiometryPass](http://www.biometrypass.com/wp-content/themes/handcrafted-wp-theme-master/images/logo.png)
 
+[http://www.biometrypass.com/](Biometry Pass)
 * Procesamiento de Imagenes
 
-h2. 2. CaptAxion (Chilena)
-!http://captaxion.com/wp-content/uploads/2015/10/logo-small.png!
-http://captaxion.com/
+## 2. CaptAxion (Chilena)
+![CaptAxion](http://captaxion.com/wp-content/uploads/2015/10/logo-small.png)
 
+[http://captaxion.com/](Capta Axion)
 * Procesamiento de Imagenes
 
-h2. 3. Orand (Chlena)
-!data:image/png;base64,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!
-http://www.orand.cl/
+## 3. Orand (Chlena)
+![Orand](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx0AWBSclJV3DUpgGZPlOhXKY2_DWjfDpO-ujC1Q1d234fl6QecQ)
 
+[http://www.orand.cl/](Orand S.A.)
 * Procesamiento de Imagenes
 * Deep Learning
 
 Hemos tenido alumnos en práctica, memoristas y actualmente tenemos una tesista de magister. Los principales temas en los que trabajamos son visión por computador, machine learning y NLP.
+
 Hacemos tanto investigacion como desarrollo de software. Nuestro proyecto más visible hasta el momento es Impresee. http://impresee.com/#/landing/home
+
 Mi contacto es juan.barrios@orand.cl 
 
-h2. 4. CMM
+## 4. CMM
+
 http://www.cmm.uchile.cl/
 
-h2. 5. Observatorio AURA (La Serena) 
-!http://www.aura-astronomy.org/images/Main/AURAlogo.png!
-http://www.aura-astronomy.org/
+## 5. Observatorio AURA (La Serena) 
+![Aura](http://www.aura-astronomy.org/images/Main/AURAlogo.png)
 
+http://www.aura-astronomy.org/
 * Procesamiento de Imagenes Astronomica
 
-Hablar con: -(Martes o Jueves)Pablo Guerrero (DCC)
+### Hablar con: -(Martes o Jueves)Pablo Guerrero (DCC)
